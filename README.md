@@ -166,16 +166,6 @@ Thiết kế đã hoàn tất quá trình Implementation và Generate Bitstream 
 
 ## 9. Báo cáo và tài liệu
 
-Báo cáo chi tiết của đề tài được lưu tại:
-
-[`report/RGBLED_PWM_Bao_Cao_Da_Can_Chinh.pdf`](report/RGBLED_PWM_Bao_Cao_Da_Can_Chinh.pdf)
+Báo cáo chi tiết của đề tài: RGBLED_PWM_Bao_Cao_TKHTN.pdf
 
 Repository chứa mã nguồn VHDL, chương trình C, Testbench, file XDC và các tài liệu phần cứng liên quan đến thiết kế.
-
-## 10. Tác giả
-
-**Phạm Quang Thông**  
-Sinh viên – Học viện Kỹ thuật Mật mã  
-Môn học: Thiết kế hệ thống nhúng
-
-GitHub: [zuri1476](https://github.com/zuri1476)
