@@ -50,5 +50,4 @@ LED1: Xanh lá
 | 0x14 | LED1 Blue |
 
 ### 7. Báo cáo
-Xem file:
-report/RGBLED_PWM_Bao_Cao_Da_Can_Chinh.pdf
+Xem file: RGBLED_PWM_Bao_Cao_TKHTN.pdf
