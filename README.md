@@ -28,7 +28,7 @@ và UART để nhận dữ liệu điều khiển từ máy tính.
 ### 4. Cấu trúc mã nguồn
 - src/: Mã nguồn VHDL, C và Testbench.
 - constraints/: File ràng buộc chân FPGA.
-- report/: Báo cáo môn học hoàn chỉnh.
+- RGBLED_PWM_Bao_Cao_TKHTN.pdf: Báo cáo môn học hoàn chỉnh.
 
 ### 5. Định dạng dữ liệu UART
 R0 G0 B0 R1 G1 B1
